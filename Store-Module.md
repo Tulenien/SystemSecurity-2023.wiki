@@ -14,10 +14,6 @@ This module allows user to access website store and purchase digital content wit
 | | [Security Misconfiguration](https://owasp.org/API-Security/editions/2023/en/0xa8-security-misconfiguration/) | Ensure that all API communications from the client to the API server and any downstream/upstream components happen over an encrypted communication channel (TLS), regardless of whether it is an internal or public-facing API |
 | | | Be specific about which HTTP verbs each API can be accessed by: all other HTTP verbs should be disabled |
 | | | Where applicable, define and enforce all API response payload schemas, including error responses |
-| | [Improper Inventory Management](https://owasp.org/API-Security/editions/2023/en/0xa9-improper-inventory-management/) |  Inventory all API hosts and document important aspects of them |
-| | | Inventory integrated services and document important aspects such as their role in the system, what data is exchanged (data flow), and their sensitivity |
-| | | Avoid using production data with non-production API deployments. If this is unavoidable, these endpoints should get the same security treatment as the production ones |
-| | | When newer versions of APIs include security improvements, perform a risk analysis to inform the mitigation actions required for the older versions |
 | | [Unsafe Consumption of API's](https://owasp.org/API-Security/editions/2023/en/0xaa-unsafe-consumption-of-apis/) | Ensure all API interactions happen over a secure communication channel (TLS) |
 | | | Always validate and properly sanitize data received from integrated APIs before using it |
 | | | Maintain an allow-list of well-known locations integrated APIs may redirect yours to |
