@@ -54,6 +54,13 @@ System is decomposed into different modules - microservices, where each one is o
 
 | STRIDE | Threat | Mitigation |
 | -------- | ------- | ------- |
+| Repudiation | Logs tampering | Control access to files where logs are stored |
+| | | Use SDL to organize safe logging in the application |
+| | | Automate logs scan for abnormalities in context of the application |
+| | | Implement logs compression and storage instead of deleting them |
+
+| STRIDE | Threat | Mitigation |
+| -------- | ------- | ------- |
 | Information disclosure | XXE data disclosure | Explicitly disable XXE processing |
 | | [Unrestricted Access to Sensitive Business Flows](https://owasp.org/API-Security/editions/2023/en/0xa6-unrestricted-access-to-sensitive-business-flows/) | Identify the business flows that might harm the business if they are excessively used |
 | | | Use SDL and determine business risks on the planning stage of development |
