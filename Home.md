@@ -5,7 +5,7 @@ The STRIDE model is a threat modelling framework that helps identify different t
 The following list contains links to the analysis of the modules the software system consists of:
 
 - [Store Module](https://github.com/Tulenien/SystemSecurity-2023/wiki/Store-Module)
-- [Authentication Module]
+- [Authentication Module](https://github.com/Tulenien/SystemSecurity-2023/wiki/Users-Authentication-Module)
 - News Feed Module (is read-only, can only be affected if other modules are breached)
 - Users Module (has the same vulnerabilities as store module, less valuable)
 
