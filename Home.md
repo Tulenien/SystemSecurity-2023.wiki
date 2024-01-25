@@ -12,8 +12,8 @@ The following list contains links to the analysis of the modules the software sy
 ## System design
 
 [System Layout C4 diagram [C2]](https://github.com/Tulenien/SystemSecurity-2023/blob/master/img/systemLayout.pdf)
-[System Layout C4 diagram [C3]](https://github.com/Tulenien/SystemSecurity-2023/blob/master/img/detailedSystemLayout.pdf)
 
+[System Layout C4 diagram [C3]](https://github.com/Tulenien/SystemSecurity-2023/blob/master/img/detailedSystemLayout.pdf)
 
 The purpose of the system in question is to create a dynamic and mutually beneficial ecosystem where users can actively contribute to and support the ongoing development of a project by purchasing digital content. That requires integration with Banking API's and raises security issues.
 
