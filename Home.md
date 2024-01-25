@@ -5,11 +5,15 @@ The STRIDE model is a threat modelling framework that helps identify different t
 The following list contains links to the analysis of the modules the software system consists of:
 
 - [Store Module](https://github.com/Tulenien/SystemSecurity-2023/wiki/Store-Module)
--
--
-...
+- [Authentication Module]
+- News Feed Module (is read-only, can only be affected if other modules are breached)
+- Users Module (has the same vulnerabilities as store module, less valuable)
 
 ## System design
+
+[System Layout C4 diagram [C2]](https://github.com/Tulenien/SystemSecurity-2023/blob/master/img/systemLayout.pdf)
+[System Layout C4 diagram [C3]](https://github.com/Tulenien/SystemSecurity-2023/blob/master/img/detailedSystemLayout.pdf)
+
 
 The purpose of the system in question is to create a dynamic and mutually beneficial ecosystem where users can actively contribute to and support the ongoing development of a project by purchasing digital content. That requires integration with Banking API's and raises security issues.
 
@@ -29,13 +33,6 @@ System is decomposed into different modules - microservices, where each one is o
 | | | Use the authorization mechanism to check if the logged-in user has access to perform the requested action on the record in every function that uses an input from the client to access a record in the database |
 | | | Write tests to evaluate the vulnerability of the authorization mechanism |
 | | | Prefer the use of random and unpredictable values as GUIDs for records' IDs |
-| | [Broken authentication](https://owasp.org/API-Security/editions/2023/en/0xa2-broken-authentication/) | Protect the sensible endpoints by using role system and required authorization | Protect the sensible endpoints by using role system and required authorization |
-| | | Use authentication timeout and force the idle user out of the system |
-| | | Restrict access of company workers to the parts of the application they are not currently working with and production data |
-| | | Implement two-step authentication |
-| | | Implement weak-password check |
-| | | Implement account lockout/captcha mechanisms to prevent brute force attacks |
-| | | API-keys should not be used for user authentication |
 | | Phishing | Instruct users of the website of the official communication channels and declare other sources untrustworthy |
 | | Social Engineering | Instruct users of the website of the sensible information which has never to be shared with anybody else |
 | | | Use SDL practices to eliminate possibility of the development team or managers sharing sensible information with third-parties |
